@@ -1,0 +1,12 @@
+.uber-button{
+    background-color:black;
+    color:white;
+    font-weight:bold;
+    height: 40px;
+    width: 150px;
+    cursor:pointer;
+    transition: opacity 0.15s;;
+
+  
+
+  }
