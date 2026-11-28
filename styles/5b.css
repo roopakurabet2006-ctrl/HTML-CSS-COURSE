@@ -1,0 +1,16 @@
+.title{
+    font-family: Arial;
+    font-size: 26px;
+    color:black;
+    
+    font-weight: bold;
+    margin-bottom:8px;
+    margin-top: 0;
+  }
+  .end-row{
+    font-family: Arial;
+    font-size: 18px;
+    font-style: italic;
+    color:red;
+    margin-top:0;
+  }
